@@ -18,12 +18,12 @@ public class Blackjack : NetworkBehaviour
 
         if (chipType == ChipType.Hurt)
         {
-            chip.networkObject = Runner.Spawn(defaultChipPrefab, chipContainer.position);
+            chip.networkObject = Runner.Spawn(defaultChipPrefab, chipContainer.transform.position);
             chipContainer.StackChip(chip);
             chipContainer.attackChips.Add(chip);
         }
         else if (chipType == ChipType.Heal)
-            chip.networkObject = Runner.Spawn(healChipPrefab, chipContainer.position);
+            chip.networkObject = Runner.Spawn(healChipPrefab, chipContainer.transform.position);
             chipContainer.healChips.Add(chip);
 
         chip.networkObject.GetComponent<SFX>().PlaySoundEffect();

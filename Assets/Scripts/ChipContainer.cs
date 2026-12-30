@@ -11,8 +11,6 @@ public class ChipContainer : MonoBehaviour
     }
 
     [SerializeField] public ContainerType containerType;
-
-    public Vector3 position;
     public List<Chip> attackChips = new List<Chip> { };
     public List<Chip> healChips = new List<Chip> { }; // Continue pattern when i add more chips
 
